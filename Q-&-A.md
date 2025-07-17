@@ -18,6 +18,8 @@ gedit ~/.bashrc
 正确示范：
 ![图片](https://user-images.githubusercontent.com/66028151/227314704-d13dd5f1-9579-42f1-828f-dd2bdfe4e61c.png)
 
+**请确保`export ROS_PACKAGE_PATH`在文件的末尾！**
+
 ## 无法启动Gazebo
 ### 问题描述
 启动仿真后，PX4能正常运行，但是提示Gazebo错误
