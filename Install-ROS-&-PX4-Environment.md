@@ -64,6 +64,11 @@ git submodule update --init --recursive
 
 **【注意】更新子模块的时候请不要中断，中断后会导致部分模块缺失导致无法克隆成功，后续编译会失败，请耐心等待！**
 
+***【温馨提示】如果中断或者失败，请执行以下命令后重新执行上述命令。***
+```bash
+git submodule sync --recursive
+```
+
 
 ### 3.3 配置依赖
 
