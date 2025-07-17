@@ -98,6 +98,7 @@ export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:~/PX4-Autopilot/Tools/sitl_gazebo
 
 保存后关闭窗口。
 
+**后续添加路径也烦请确保`export ROS_PACKAGE_PATH`在文件的末尾！不然后果自负！**
 
 ### 3.6 测试
 
