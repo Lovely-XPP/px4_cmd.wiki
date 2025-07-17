@@ -18,7 +18,7 @@ gedit ~/.bashrc
 正确示范：
 ![图片](https://user-images.githubusercontent.com/66028151/227314704-d13dd5f1-9579-42f1-828f-dd2bdfe4e61c.png)
 
-**请确保`export ROS_PACKAGE_PATH`在文件的末尾！**
+**后续添加路径也烦请确保`export ROS_PACKAGE_PATH`在文件的末尾！要不然不怕麻烦就再来一次吧！**
 
 ## 无法启动Gazebo
 ### 问题描述
@@ -35,8 +35,8 @@ killall gzclient
 ### 问题描述
 在编译 PX4 的时候提示 `make [Error] XXXX`，一般来说都是缺文件，说明`git submodule`意外终止或手动终止。
 ### 解决方法
-删除仓库，重新克隆，删除代码如下:
+如果中断或者失败，请先在仓库路径下执行以下命令:
 ```bash
-rm -rf ~/PX4-Autopilot
+git submodule sync --recursive
 ```
-然后从安装指导手册第三节：安装PX4环境重新开始。
+然后从安装指导手册第三节：安装PX4环境中的 3.2 小节继续。
